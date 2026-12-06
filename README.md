@@ -7,7 +7,7 @@
 
 <h1 align="center">Hi, I'm Marcileno Reda</h1>
 
-<h2 align="center">Software Engineer | FullStack Developer</h2>
+<h2 align="center">Software Engineer | Full-Stack Developer | Founder @ JoyCoders | Business Systems & Digital Solutions | Shopify Expert</h2>
 <br>
 
   <p align="center">
